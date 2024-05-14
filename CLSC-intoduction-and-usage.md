@@ -8,17 +8,14 @@
 ## INSTALLING THE TOOL:
 run the [install.sh](https://github.com/Tigo-cmd/CLI_Source_Control/blob/main/install.sh) file as root eg,` sudo ./install.sh` and sit tight till it installs
 
-![demo](https://![install](github.com/Tigo-cmd/CLI_Source_Control/tree/main/images/instal1.png)
-![demo](https://github.com/Tigo-cmd/CLI_Source_Control/images/install2.png)
+![Uploading install2.png…]()
 
 # USING THE TOOL
 run `sc -h` for help message on how to use the tool
-
-![demo](images/helpdemo.png)
-
 stage files, commit, and push to git (utilizing the "git add, commit, push" )
  example:
 run `sc -a 'filename' -c -p`
+![Uploading helpdemo.png…]()
 
 it asks for commit messages and pushes automatically
 
