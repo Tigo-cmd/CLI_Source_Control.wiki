@@ -7,13 +7,13 @@
 # HOW TO USE
 ## INSTALLING THE TOOL:
 run the [install.sh](https://github.com/Tigo-cmd/CLI_Source_Control/blob/main/install.sh) file as root eg,` sudo ./install.sh` and sit tight till it installs
-![demo](https://![install](github.com/Tigo-cmd/CLI_Source_Control/tree/main/images/instal1.png)
-***
 
+![demo](https://![install](github.com/Tigo-cmd/CLI_Source_Control/tree/main/images/instal1.png)
 ![demo](https://github.com/Tigo-cmd/CLI_Source_Control/images/install2.png)
 
 # USING THE TOOL
 run `sc -h` for help message on how to use the tool
+
 ![demo](images/helpdemo.png)
 
 stage files, commit, and push to git (utilizing the "git add, commit, push" )
@@ -22,7 +22,9 @@ run `sc -a 'filename' -c -p`
 
 it asks for commit messages and pushes automatically
 
+
 ![demo](https://github.com/Tigo-cmd/CLI_Source_Control/images/source_demo.png)
+
 
 you can still run ` sc -p` to push after` sc -a 'filename' -c`
 
@@ -38,7 +40,9 @@ use -t for normal source files, -t+ for functions , -t++ for classes more will b
 
 `sc -t file.py`
 
+
 ![pic](https://github.com/Tigo-cmd/CLI_Source_Control/images/t.png)
+
 
 `sc -t+ file2.py`
 
@@ -48,12 +52,16 @@ asks for a prototype; if none, it is created without one and the user has to inp
 `sc -t++ file3.py`
 
 ![ttt](https://github.com/Tigo-cmd/CLI_Source_Control/images/ttt.png)
+
+
 creates class files
 
 # CREATE PACKAGES
 it creates Python packages with an init file inside the directory more functionalities will be added later on in sc 2.0
 
 `sc -d "python package name"`
+
+
 ![pkg](https://github.com/Tigo-cmd/CLI_Source_Control/images/pkg.png)
 
 
