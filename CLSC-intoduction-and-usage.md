@@ -28,8 +28,8 @@ it asks for commit messages and pushes automatically
 
 you can still run ` sc -p` to push after` sc -a 'filename' -c`
 
-## Note that `sc -a `and `-c `must be executed together otherwise it won't commit but exist successfully
-## Note **sc** will check if the current dir is a git repository before performing the operations if not the operations won't be successful
+**Note** that `sc -a `and `-c `must be executed together otherwise it won't commit but exist successfully
+** Note** **sc** will check if the current dir is a git repository before performing the operations if not the operations won't be successful
 
 
 # CREATE SOURCE CODE FILES:
@@ -68,7 +68,7 @@ it creates Python packages with an init file inside the directory more functiona
 # Try it
 `sc -t file.py -t+ test_file.py -a file.py test_file.py -c -p`
 
-## Note: SC supports c file creations the same processes used above are also applicable to it
+** Note**: SC supports c file creations the same processes used above are also applicable to it
 
 
 # MORE UP-AND-COMING FEATURES
