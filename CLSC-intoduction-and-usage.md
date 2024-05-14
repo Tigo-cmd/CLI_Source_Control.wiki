@@ -1,11 +1,15 @@
 # Welcome to the CLI_Source_Control wiki!
 
+***
+
 ### This new tool is gonna help speed up your projects and command line control you'd never regret using it... It is called [command line source control](https://github.com/Tigo-cmd/CLI_Source_Control) I'll be documenting how to use the tool in your terminal/tty it's very easy to use and saves you all the stress and repetitive tasks it is written in python and handles committing, pushing, staging changes. creating py files and functions, classes, etc although it's still under development it's ready and can help a lot..
 
 # HOW TO USE
 ## INSTALLING THE TOOL:
 run the [install.sh](https://github.com/Tigo-cmd/CLI_Source_Control/blob/main/install.sh) file as root eg,` sudo ./install.sh` and sit tight till it installs
-![demo](https://github.com/Tigo-cmd/CLI_Source_Control/tree/main/images/instal1.png)
+![demo](https://![install](github.com/Tigo-cmd/CLI_Source_Control/tree/main/images/instal1.png)
+***
+
 ![demo](https://github.com/Tigo-cmd/CLI_Source_Control/tree/main/images/install2.png)
 
 # USING THE TOOL
@@ -52,16 +56,13 @@ it creates Python packages with an init file inside the directory more functiona
 `sc -d "python package name"`
 ![pkg](https://github.com/Tigo-cmd/CLI_Source_Control/tree/main/images/pkg.png)
 
+
+# Try it
+`sc -t file.py -t+ test_file.py -a file.py test_file.py -c -p`
+
 ## Note: SC supports c file creations the same processes used above are also applicable to it
 
 
 # MORE UP-AND-COMING FEATURES
 **create a c file with auto adding of prototype to header files
 **Auto-create test files based on functions and auto-test... ETC stay tuned and Happy Coding!!
-
-
-
-
-
-
-
